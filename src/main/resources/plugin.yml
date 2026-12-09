@@ -1,0 +1,6 @@
+name: TntCannon
+version: '${version}'
+
+main: dev.fadakastudios.tntcannon.TntCannon
+api-version: '1.21.11'
+load: POSTWORLD
